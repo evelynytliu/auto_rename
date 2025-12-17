@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧檔案重新命名工具 | Smart File Renamer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i data-lucide="file-signature"></i>
+                    <span>Smart Renamer</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">功能介紹</a></li>
+                    <li><a href="#guide">使用教學</a></li>
+                    <li><a href="#download" class="btn-primary">立即下載</a></li>
+                </ul>
+            </nav>
+
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>讓檔案整理<br><span class="gradient-text">簡單又高效</span></h1>
+                    <p class="hero-desc">專為繁瑣工作流程設計的智慧命名工具。透過字典替換、自動清理與即時預覽，在幾秒鐘內處理成千上萬個檔案。</p>
+                    <div class="cta-group">
+                        <a href="#download" class="btn-primary large">免費下載 v1.0 <i data-lucide="download"></i></a>
+                        <a href="#features" class="btn-secondary">了解更多</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="screenshot.png" alt="Smart File Renamer Interface Screenshot">
+                        <div class="glow-effect"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-shape"></div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>強大功能，極致簡約</h2>
+                <p>我們重新思考了批次命名的體驗，讓每一個步驟都直覺流暢。</p>
+            </div>
+
+            <div class="feature-overview-container" style="text-align: center; margin-bottom: 4rem;">
+                <img src="feature_overview.png" alt="Smart Renamer Feature Overview"
+                    style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 20px 40px -10px rgba(0,0,0,0.5);">
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon-box blue">
+                        <i data-lucide="book-a"></i>
+                    </div>
+                    <h3>智慧字典替換</h3>
+                    <p>內建 <code>terms.json</code> 字典系統，能自動將中文關鍵字翻譯或替換為指定英文詞彙，標準化您的檔案命名。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box purple">
+                        <i data-lucide="sparkles"></i>
+                    </div>
+                    <h3>一鍵智慧清理</h3>
+                    <p>自動偵測並移除檔名中的日期（如 20241210）、多餘的分隔符號與雜亂字元，還您一個乾淨的列表。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box green">
+                        <i data-lucide="eye"></i>
+                    </div>
+                    <h3>即時預覽與編輯</h3>
+                    <p>修改看的見！在執行前預覽所有變更。發現不滿意的地方？雙擊該項目即可單獨手動編輯。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon-box orange">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>安全操作機制</h3>
+                    <p>支援 Ctrl+Z 復原操作。所有變更僅在您點擊「執行重命名」後才會生效，徹底避免誤操作風險。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guide Section -->
+    <section id="guide" class="guide">
+        <div class="container">
+            <div class="guide-wrapper">
+                <div class="guide-text">
+                    <h2>使用流程</h2>
+                    <ul class="steps">
+                        <li>
+                            <span class="step-num">01</span>
+                            <div>
+                                <h4>匯入檔案</h4>
+                                <p>直接將檔案或資料夾拖入程式視窗，或使用「加入檔案」按鈕。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">02</span>
+                            <div>
+                                <h4>選擇工具</h4>
+                                <p>使用上方工具列：套用字典、加入流水號、或文字取代。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="step-num">03</span>
+                            <div>
+                                <h4>預覽並執行</h4>
+                                <p>確認「新檔名」欄位無誤後，點擊「執行重命名」即可完成。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="guide-visual">
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="code-content">
+                            <p class="comment"># example_workflow</p>
+                            <p><span class="keyword">Original</span>: 專案_20231216_定稿.pdf</p>
+                            <p><span class="keyword">Action</span>: [智慧清理] + [字典:專案->Project]</p>
+                            <p><span class="result">Result</span>: Project_Final.pdf</p>
+                            <br>
+                            <p class="success"><i data-lucide="check"></i> Rename Success!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-left">
+                <h4>智慧檔案重新命名工具</h4>
+                <p>簡單、快速、準確的檔案管理小幫手。</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://evelynytliu.github.io/" target="_blank" class="author-link">
+                    Created by <span>Evelyn YT Liu</span> <i data-lucide="external-link"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
